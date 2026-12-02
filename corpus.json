@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/vicente-lopez/acts",
+ "path": "argentina/buenos-aires/vicente-lopez/acts",
+ "acts": 158,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Vicente López (SIBOM)",
+ "name": "Vicente López",
+ "code": "AR-B-VICENTE-LOPEZ",
+ "language": "es",
+ "coverage": "158 acts, 160 dated versions from 2017-08-12 to 2023-12-15",
+ "history": "in-force",
+ "history_from": "2017-08-12",
+ "record_to": "2026-11-04",
+ "checked_on": "2026-11-04",
+ "record_note": "Publisher: Boletín Oficial Municipal de Vicente López (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
